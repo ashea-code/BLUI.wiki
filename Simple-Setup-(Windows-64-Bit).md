@@ -96,3 +96,50 @@ void ATestProjectGameMode::Tick(float DeltaTime)
 
 And that's it! Build your solution and we can move on!
 
+
+***
+
+
+## Example HUD
+
+The BLUI 1.0 release comes with an ExampleHUD blueprint file. Go ahead and copy that over into your content directory:
+
+![](https://cloud.githubusercontent.com/assets/1334174/6083126/6352709c-adf4-11e4-9234-8de743c18f6b.PNG)
+
+
+BLUI requires you have at least once ONE material that it can work with. So go ahead and create a new **material** in your content browser.
+
+You have do add a `Param2D` node, and set it as the base color. The name of the parameter has to be `BluTexture`
+
+See below:
+
+![](https://cloud.githubusercontent.com/assets/1334174/6083165/aa8d9234-adf4-11e4-9a05-adb5162f5e10.PNG)
+![](https://cloud.githubusercontent.com/assets/1334174/6083173/b3891d86-adf4-11e4-9a8c-08497fe4e4a7.PNG)
+
+### Using ExampleHUD
+
+Open up the ExampleHUD blueprint in editor, and take a look at the event graph. Example HUD is already wired up to work with mouse and keyboard input from the UMG widget. It's recommended you start out using Example HUD until you get more familiar with BLUI.
+
+We have to tell ExampleHUD which material to use, so select it under the `Set Base Material` node:
+
+![](https://cloud.githubusercontent.com/assets/1334174/6083229/0dc76186-adf5-11e4-9dff-585677aa9236.PNG)
+
+Next, set the `default URL` to something of your choice!
+
+![](https://cloud.githubusercontent.com/assets/1334174/6083252/364b3aec-adf5-11e4-9c8e-025d43700a29.PNG)
+
+Save and compile the ExampleHUD blueprint.
+
+***
+
+Let's open up the **level blueprint** and add a new instance of ExampleHUD to the viewport...
+
+![](https://cloud.githubusercontent.com/assets/1334174/6083295/73056fac-adf5-11e4-8ada-64a8716264fa.PNG)
+
+Now, run the game in editor, and see the magic happen!
+
+***
+
+### Power to stand out!
+
+![](https://cloud.githubusercontent.com/assets/1334174/6083273/50abfcaa-adf5-11e4-8261-b4aa2e567e41.PNG)
