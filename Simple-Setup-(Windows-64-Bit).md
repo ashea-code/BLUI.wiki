@@ -49,60 +49,24 @@ PublicDependencyModuleNames.Add("Blu");
 
 The file should look like the image above. 
 
-Build your solution.
-
-***
-
-Next, we need to override the game mode's default tick function, to tick the CEF runtime loop.
-
-Locate the header and cpp files of your game mode:
-
-![](https://cloud.githubusercontent.com/assets/1334174/6083009/9bcad0aa-adf3-11e4-822d-74e565c8b4b6.PNG)
-
-### Header
-
-Add the following function declaration to your game mode class header:
-
-```C++
-void Tick(float DeltaTime) override;
-```
-
-It should now look like:
-
-![](https://cloud.githubusercontent.com/assets/1334174/6083020/ba903692-adf3-11e4-9a9b-e13f4c1587a3.PNG)
-
-### CPP file
-
-Now we need to add the actual function to the cpp file. **NOTE** we also must add a new header include:
-
-```C++
-#include "Blu/Public/BluManager.h"
-```
-
-Then add the function:
-
-```C++
-void ATestProjectGameMode::Tick(float DeltaTime)
-{
-
-	BluManager::doBluMessageLoop();
-	Super::Tick(DeltaTime);
-
-}
-```
-
-![](https://cloud.githubusercontent.com/assets/1334174/6083025/bbf3ceae-adf3-11e4-8e02-960eee0c6248.PNG)
-
-
 And that's it! Build your solution and we can move on!
 
 
 ***
 
+## Running the Update Loop
+
+**As of release 2.1 you no longer need to modify ANY C++ to make CEF update!**
+
+Simply open up your level blueprint, and add the following nodes:
+
+![](https://cloud.githubusercontent.com/assets/1334174/6385856/fdebffda-bd3d-11e4-976a-cfaa82eb42bb.png)
+
+That's it! -- **Always ensure these nodes are in each level blueprint (ie: when you make a new level)**
 
 ## Example HUD
 
-The BLUI 1.0 release comes with an ExampleHUD blueprint file. Go ahead and copy that over into your content directory:
+The BLUI release package comes with an ExampleHUD blueprint file. Go ahead and copy that over into your content directory:
 
 ![](https://cloud.githubusercontent.com/assets/1334174/6083126/6352709c-adf4-11e4-9234-8de743c18f6b.PNG)
 
