@@ -64,6 +64,100 @@
 
 ![leftrightclick](https://cloud.githubusercontent.com/assets/1334174/8039471/fccb1718-0dd7-11e5-995b-8cf9031b4b64.PNG)
 
-> Triggers specified mouse Left/Right click at specific coordinates taken from the Vector2D.
+> Triggers specified mouse Left/Right click at specific coordinates taken from the Vector2D. (From top left of browser's page)
 
 > Also allows for scale, which the vector will be divided by.
+
+***
+
+**Mouse Move**
+
+![mousemove](https://cloud.githubusercontent.com/assets/1334174/8039524/63a575a0-0dd8-11e5-898d-67ad82899710.PNG)
+
+> Move the "mouse" inside the browser to the specific coordinates taken from the Vector2D. (From top left of browser's page)
+
+> Also allows for scale, which the vector will be divided by.
+
+***
+
+**Trigger Mouse Wheel**
+
+![scrollwheel](https://cloud.githubusercontent.com/assets/1334174/8039579/d0860e6e-0dd8-11e5-8eac-de284e7fa04e.PNG)
+
+> Trigger a scroll wheel event at the coordinates taken from the Vector2D
+
+> Mouse wheel delta controls how far the page will scroll with one click
+
+***
+
+**Key Press**
+
+![onkeydown](https://cloud.githubusercontent.com/assets/1334174/8039713/a2dffc26-0dd9-11e5-88f2-d5df9f01300d.PNG)
+
+> Trigger a key press event
+
+> Requires a FKeyEvent
+
+***
+
+**Key Char Press**
+
+![onkeychar](https://cloud.githubusercontent.com/assets/1334174/8039775/01123656-0dda-11e5-9211-4c5857f20354.PNG)
+
+> Trigger a Character key press using an FKeyEvent
+
+***
+
+**Raw Char Key Press**
+
+![rawcharpress](https://cloud.githubusercontent.com/assets/1334174/8039875/8c815488-0dda-11e5-9629-dfbe0798b492.PNG)
+
+> If you wish to trigger a character key press without an FKeyEvent, use this node.
+
+***
+
+**Special Key Press**
+
+![specialkeypress](https://cloud.githubusercontent.com/assets/1334174/8039915/cfc976d0-0dda-11e5-921f-497b7b933ec2.PNG)
+
+> If you wish to trigger a special key press without an FKeyEvent, use this node.
+
+***
+
+**Close Browser**
+
+![closebrowser](https://cloud.githubusercontent.com/assets/1334174/8039973/11ea181c-0ddb-11e5-8295-671bfc5b61d0.PNG)
+
+> Closes the browser process and stops drawing. Ensure ALL references to this BluEye and its textures are cleaned up and not in use.
+
+***
+
+**Is Browser Loading**
+
+![isloading](https://cloud.githubusercontent.com/assets/1334174/8040063/9fc4db0e-0ddb-11e5-8b89-746a05befa3a.PNG)
+
+> Returns a Boolean that indicates if the browser is still loading or not
+
+***
+
+**Navigate Forward/Back**
+
+![navforwardback](https://cloud.githubusercontent.com/assets/1334174/8040108/f15407a6-0ddb-11e5-9cd1-7aa09d42db83.PNG)
+
+> Make the browser go forward or backward in its history.
+
+***
+
+**Reload Browser**
+
+![reload](https://cloud.githubusercontent.com/assets/1334174/8040155/38eb92a0-0ddc-11e5-954b-5c2a0a4fae41.PNG)
+
+> Reload the current page in the browser.
+
+> Allows ignoring cache to trigger a hard refresh.
+
+**Resize Browser**
+
+![resize](https://cloud.githubusercontent.com/assets/1334174/8040194/7c103a72-0ddc-11e5-8884-67a5c0402263.PNG)
+
+> Internally re-size the browser size, this will also change the texture's draw size.
