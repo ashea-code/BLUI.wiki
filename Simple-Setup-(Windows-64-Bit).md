@@ -25,13 +25,7 @@ Now you need to grab the latest release of BLUI form the [Releases Page](https:/
 
 And copy the `BLUI` folder in the zip archive into your project's `Plugins` Directory
 
-**IMPORTANT!**
-**Copy** the files located inside the `shipping` folder to your Unreal Engine binaries folder (such as `C:\Program Files\Unreal Engine\4.6\Engine\Binaries\Win64`) 
-
-This allows the BLUI process to run with the Editor
-
 **You must now REGENERATE your Visual Studio project file either form within the editor or from the windows context menu**
-
 
 ***
 
